@@ -1,0 +1,11 @@
+# .gitignore for WordPress
+wp-admin/
+wp-includes/
+wp-content/cache/
+wp-content/uploads/
+wp-content/themes/!your-custom-theme-name
+wp-content/plugins/
+wp-config.php  # Keep this local, it contains database passwords
+.htaccess
+license.txt
+readme.html
